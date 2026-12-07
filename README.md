@@ -2,10 +2,6 @@
 
 Full-stack builder focused on AI-powered knowledge workflows, deterministic Go engines, and developer tooling.
 
-## What I'm Building
-
-- **Team Brain** ([team.haohuoban.com](https://team.haohuoban.com)) — A collaborative workspace turning scattered team records, notes, and files into structured archives and interactive AI-generated mind maps (`Go` + `Vue / TypeScript`).
-
 ## Open Source Projects
 
 - [**notes2mindmap**](https://github.com/mopalie/notes2mindmap) — Zero-dependency Go CLI & library converting Markdown/raw notes into structured Mind Map JSON and Mermaid diagrams, with built-in **xAI Grok API** support.
@@ -19,5 +15,4 @@ Full-stack builder focused on AI-powered knowledge workflows, deterministic Go e
 
 ## Connect
 
-- Website: [team.haohuoban.com](https://team.haohuoban.com)
 - X: [@mopalie](https://x.com/mopalie)
